@@ -4,7 +4,7 @@ Frontend developer and 42 Berlin student, backed by a strong C/C++ foundation.
 
 ### Now
 - 🛠️ Building frontend projects with HTML, CSS, TypeScript and React
-- 🛠️ Applying what I learned in C/C++ (memory, algorithms, networking) to understand how the web works under the hood
+- 🛠️ Applying what I learned in C/C++ (memory, algorithms, networking) to understand how the web works
 
 ### Pets
 - [**Tarot Reading App**](https://github.com/tjllis/bimbo_tarot): humorous tarot readings in three steps: pick a reading, shuffle, reveal
